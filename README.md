@@ -1,66 +1,83 @@
 # Electricity Billing System
 
-## Description
-The Electricity Billing System is a web-based application designed to manage electricity billing operations efficiently. It allows users to calculate bills, generate invoices, and visualize power consumption trends using charts and data analytics.
+A web-based project for managing electricity billing operations. The documented functionality includes customer management, bill generation, invoice handling, payment-status tracking, and electricity-consumption visualisation.
 
 ## Features
-- User authentication and role-based access control (Admin & User)
+
+- User authentication and Admin/User roles
 - Customer registration and management
 - Electricity bill generation and invoice management
-- Power consumption analysis using dynamic charts
-- Payment status tracking
-- Data analytics for power usage trends
-- Responsive UI for seamless interaction
+- Payment-status tracking
+- Power-consumption charts and analytics
+- Responsive user interface
 
-## Technologies Used
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Java, PHP
-- **Database:** MySQL
-- **Data Analytics & Charts:** Python (for power chart generation)
+## Technology stack
 
-## Installation & Setup
-### Prerequisites
-- XAMPP/WAMP for PHP & MySQL
+| Area | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Java, PHP |
+| Database | MySQL |
+| Analytics and charts | Python |
+
+## Prerequisites
+
+The original project setup describes the following tools:
+
+- XAMPP or WAMP for PHP and MySQL
 - Java Development Kit (JDK)
-- Python (for data analytics and chart generation)
+- Python for analytics and chart generation
 
-### Steps to Run the Project
+## Setup
+
 1. Clone the repository:
-   ```sh
+
+   ```bash
    git clone https://github.com/manmohanqqq/ebilling.git
+   cd ebilling
    ```
-2. Set up the database:
-   - Import `ebilling.sql` into MySQL.
-   - Configure database credentials in `config.php`.
-3. Start the backend:
-   - Run the Java server using `javac Server.java` followed by `java Server`.
-4. Start the frontend:
-   - Open `index.html` in a browser.
-5. Generate analytics:
-   - Run `python generate_charts.py` to update power consumption data.
+
+2. Create the MySQL database and import the project's `ebilling.sql` file, if present.
+3. Configure the database connection in `config.php`, if that file is part of the project.
+4. Start the required local services through XAMPP/WAMP.
+5. Open the project's frontend entry point in a browser.
+
+### Optional analytics commands
+
+The previous project instructions refer to a Java server and a Python chart-generation script. If the corresponding source files are present in this repository, the commands are:
+
+```bash
+javac Server.java
+java Server
+python generate_charts.py
+```
+
+Check the actual filenames and project structure before running these commands.
 
 ## Usage
-- **Admin Panel:**
-  - Manage users and customers
-  - Generate and track bills
-  - View power consumption insights
-- **User Panel:**
-  - View and pay electricity bills
-  - Track power consumption history
 
-## Future Enhancements
-- AI-based consumption prediction
-- Secure online payment gateway integration
-- Mobile app support
+The documented application roles are:
+
+**Admin**
+- Manage users and customers
+- Generate and track electricity bills
+- Review power-consumption insights
+
+**User**
+- View electricity bills
+- Check payment status
+- Review consumption history
+
+## Future improvements
+
+- Electricity-consumption forecasting
+- Online payment integration
+- Mobile-friendly application experience
 
 ## Contributing
-Feel free to contribute by submitting pull requests. Make sure to follow best practices and comment on your code.
+
+Bug reports and improvement suggestions are welcome. Please open an issue with steps to reproduce a problem or a clear description of the proposed change.
 
 ## License
-This project is licensed under the MIT License - see the `LICENSE` file for details.
 
-## Contact
-For any queries or support, contact:
-- Email: support@ebilling.com
-- GitHub Issues: https://github.com/your-repo/ebilling/issues
-
+Add or link a license file if you intend to distribute this project under an open-source license.
